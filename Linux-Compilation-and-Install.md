@@ -23,4 +23,4 @@ Thanks to the case sensitive filenames in linux, I would recommend renaming the 
 The instructions from the [readme](../blob/master/README.md) still apply and you should configure botInfo.txt and set up your firefox profile if so desired.
 
 ###An important note###
-The version of Ubuntu this was tested on, 14.04, contains FireFox 47, which does not work with Selenium. You must either downgrade or upgrade your FireFox version.
+The Selenium Webdriver does not work with FireFox version 47. If your distribution has this version, you must either upgrade or downgrade it for the bot to work properly.
