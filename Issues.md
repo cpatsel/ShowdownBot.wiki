@@ -1,0 +1,22 @@
+The issue labels were designed to convey specific information in as few words as possible. They are mostly self-explanatory, however some in the transition to brevity became slightly ambiguous or unclear. This page seeks to explain those labels.
+
+## Statuses
+
+### Status: Needs Verification
+This indicates that the specified issue has been encountered, or could be possible, but has not been replicated or verified. Or for issues where it is unclear if it is user error or an error from within the code, etc.
+
+### Status: Workaround
+This indicates that the issue in question has been solved in an indirect, potentially unsatisfactory way, rather than by fixing the underlying problematic code. Essentially, issues tagged with this should be reviewed at some point. Thus, an issue with high priority and open status has a higher priority than an issue with high priority and workaround status, owing to the fact that the issue has been effectively neutralized.
+
+## Priorities
+None: Issue resolved.
+
+Lowest: Non-essential, work on it if there's nothing better to do.
+
+Low: Probably needs to be fixed before the next major update.
+
+Mid: Needs to be fixed before the next update.
+
+High: Needs to be fixed immediately.
+
+Critical: Needs to be fixed yesterday.
