@@ -20,3 +20,8 @@ Mid: Needs to be fixed before the next minor update.
 High: Needs to be fixed and shipped with the next revision.
 
 Critical: Needs to be fixed yesterday.
+
+## Types
+
+### TODO
+A sort of vague descriptor I don't particularly care for, but in this context it covers a functionality that ought to be implemented.
