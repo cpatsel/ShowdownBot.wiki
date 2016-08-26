@@ -15,8 +15,8 @@ Lowest: Non-essential, work on it if there's nothing better to do.
 
 Low: Probably needs to be fixed before the next major update.
 
-Mid: Needs to be fixed before the next update.
+Mid: Needs to be fixed before the next minor update.
 
-High: Needs to be fixed immediately.
+High: Needs to be fixed and shipped with the next revision.
 
 Critical: Needs to be fixed yesterday.
