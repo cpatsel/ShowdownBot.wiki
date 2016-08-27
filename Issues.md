@@ -2,8 +2,11 @@ The issue labels were designed to convey specific information in as few words as
 
 ## Statuses
 
-### Status: Needs Verification
+### Status: Unconfirmed
 This indicates that the specified issue has been encountered, or could be possible, but has not been replicated or verified. Or for issues where it is unclear if it is user error or an error from within the code, etc.
+
+### Status: Needs Verification
+This status is used for issues who have fixes in place, but needs further verification as to whether it truly resolves the issue.
 
 ### Status: Workaround
 This indicates that the issue in question has been solved in an indirect, potentially unsatisfactory way, rather than by fixing the underlying problematic code. Essentially, issues tagged with this should be reviewed at some point. Thus, an issue with high priority and open status has a higher priority than an issue with high priority and workaround status, owing to the fact that the issue has been effectively neutralized.
