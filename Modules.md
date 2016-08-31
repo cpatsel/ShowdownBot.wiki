@@ -28,12 +28,8 @@ The thought flow of analytic mode is that the bot:
 
 The mode is limited currently in the following ways (which will hopefully be expanded upon):
 
-* It only picks the first pokemon in its team as the lead.
-* It does not use non-damaging moves, or does not use them frequently or intelligently.
 * May needlessly switch, sometimes cyclically.
 * When selecting a move, it is offensively-minded. However when switching it only considers the defensive attributes of each choice.
-* No gauge on the health of either pokemon.
-* No support yet for the multitudes of extra data for each pokemon (items, stats, etc)
 
 Abbreviation: a
 
