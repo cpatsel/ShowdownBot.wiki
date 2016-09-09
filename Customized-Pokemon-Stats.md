@@ -28,5 +28,6 @@ As seen from the example, a personal pokemon is defined with the personal:true f
 
 Since there is no real way as of yet to determine what items a Pokemon has, it would be in yours and the bot's best interest to define what items its team members have. Do note however, that currently only some items such as choice items and life orb are supported.
 
-Stat spreads, that is, the Pokemon's EV's, IV's and nature are automatically determined as mentioned above. However, since your own team is likely to differ from this spread, you can define what evs and ivs it has with the statspread object. To alter the EVs of the special attack stat, use spaEv: x; to alter the attack IVs, use atkIV, and so on.
-Natures are defined like so: For a +atk, -spd nature, it would be represented by statspread:{atkNatureMod:1.1,spdNatureMod:0.9}
+Stat spreads, that is, the Pokemon's EV's, IV's and nature are automatically determined as mentioned above. However, since your own team is likely to differ from this spread, you can define what evs and ivs it has with the statspread object. To alter the EVs of the special attack stat, use spaEV: x; to alter the attack IVs, use atkIV, and so on. IVs default to a value of 31, whereas EVs default to a value of 0. It will accept nonsensical values, but may have unknown consequences.
+
+Natures are defined like so: For a +atk, -spd nature, it would be represented by statspread {atkNatureMod:1.1,spdNatureMod:0.9}
