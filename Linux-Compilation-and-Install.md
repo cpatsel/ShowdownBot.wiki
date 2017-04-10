@@ -22,5 +22,3 @@ Once you have the program, whether you downloaded a release or compiled it yours
 Thanks to the case sensitive filenames in linux, I would recommend renaming the file to something simpler.
 The instructions from the [readme](../blob/master/README.md) still apply and you should configure botInfo.txt and set up your firefox profile if so desired.
 
-###An important note###
-The Selenium Webdriver does not work with FireFox version 47. If your distribution has this version, you must either upgrade or downgrade it for the bot to work properly.
