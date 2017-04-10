@@ -20,5 +20,5 @@ Once you have the program, whether you downloaded a release or compiled it yours
 
       mono ShowdownBot.exe
 Thanks to the case sensitive filenames in linux, I would recommend renaming the file to something simpler.
-The instructions from the [readme](../blob/master/README.md) still apply and you should configure botInfo.txt and set up your firefox profile if so desired.
+The instructions from the [readme](../blob/master/README.md) still apply and you should configure botInfo.txt and set up your chrome profile.
 
